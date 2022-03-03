@@ -8,9 +8,10 @@ Table 1. Formulation of the Problem Statement.
 |2.|What is the capacity of mixing|1kg|constraint|
 |3.|What is the cost of the machine|3000/|constraint|
 |4.|Whether it is portable or not|portable|function|
-|5.|Whether it is fully automatic or semi automatic|semi-automatic|function|
+|5.|Whether it is fully automatic or semi automatic|automatic|function|
 |6.|Whether it should have indicator or not|yes|constraint|
 |7.|Who is the end user|food industry|function|
 |8.|What should be the duration of mixing|1 hour|constraint|
 
+Problem Statement: Design and Automatic solid Mixing Machine with 1kg mixing capacity at a cost of 3000/-. The machine must be portable and automatic without any indicators. The machine will be helpful for the food industry and will save time as it will mix continuously for one hour. 
 
