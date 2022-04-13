@@ -22,9 +22,7 @@ Group members created several conceptual designs based on the given need stateme
 
 **Conceptual Design by Prof. Nalini Karchi**
 
-
-![](https://github.com/FDP-Training-Even-Sem/Group-5-Repo/blob/344aa4f8788d890327f602367b7bd57af2ba32c0/Conceptual%20Design%20by%20Prof.%20Sanjeev%20Janawade.jpeg)
-
+![](https://github.com/FDP-Training-Even-Sem/Group-5-Repo/blob/344aa4f8788d890327f602367b7bd57af2ba32c0/Conceptual%20Design%20by%20Prof.%20Nalini%20Karchi.JPG)
 
 
 
@@ -32,6 +30,7 @@ Group members created several conceptual designs based on the given need stateme
 **Conceptual Design by Prof. S A Janawade**
 
 
-![](https://github.com/FDP-Training-Even-Sem/Group-5-Repo/blob/344aa4f8788d890327f602367b7bd57af2ba32c0/Conceptual%20Design%20by%20Prof.%20Nalini%20Karchi.JPG)
+
+![](https://github.com/FDP-Training-Even-Sem/Group-5-Repo/blob/344aa4f8788d890327f602367b7bd57af2ba32c0/Conceptual%20Design%20by%20Prof.%20Sanjeev%20Janawade.jpeg)
 
 
